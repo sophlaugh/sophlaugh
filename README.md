@@ -19,7 +19,7 @@ I develop AI applications, computational experiments and educational resources. 
 
 ## Learn, create and explore
 
-<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors.svg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
+<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-rock.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
 
 **[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)** · [Textbook repository](https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors)
 
@@ -47,13 +47,9 @@ Today, Alden is an independent research and development program exploring AI age
 
 <p align="center"><em>From my world: books, ideas and computing.</em></p>
 
-### The Two-Way Mirror
-
 <p align="center">
-  <a href="assets/film/two-way-mirror.mp4"><img src="assets/film/two-way-mirror.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
+  <a href="assets/film/two-way-mirror-original.mp4"><img src="assets/film/two-way-mirror-hd.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
 </p>
-
-<p align="center"><em>A short visual exploration of human-machine interfaces.</em></p>
 
 **[Explore Project Alden on GitHub](https://github.com/sophlaugh/Project-Alden)**
 
