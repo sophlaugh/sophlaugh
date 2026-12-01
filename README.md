@@ -25,7 +25,7 @@ I develop AI applications, computational experiments and educational resources. 
 
 A free illustrated textbook bridging the physical and digital worlds. Learn about the history of computing, programming, the mechanics of artificial intelligence and the tools shaping everyday life. Written for adult learners who bring decades of experience and curiosity to a changing technological world.
 
-<a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science.svg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
+<a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
 
 **[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code and resources](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
 
