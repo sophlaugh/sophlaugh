@@ -9,8 +9,8 @@
 <p align="center"><em>Learning through creation.</em></p>
 
 <p align="center">
-  <a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><strong>AI for Seniors</strong></a> ·
   <a href="https://sophlaugh.github.io/LoveDataScience-/"><strong>LoveDataScience</strong></a> ·
+  <a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><strong>AI for Seniors</strong></a> ·
   <a href="#project-alden"><strong>Project Alden</strong></a> ·
   <a href="#selected-research"><strong>Research</strong></a>
 </p>
@@ -18,12 +18,6 @@
 I develop AI applications, computational experiments and educational resources. My research explores the architecture of intelligence in human and machine systems, with particular attention to representation, epistemic weighting, recursion and boundaries. I believe computing becomes more accessible when we can see the mathematics, understand the mechanisms and reproduce the results ourselves.
 
 ## Learn, create and explore
-
-<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-rock.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
-
-**[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)** · [Textbook repository](https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors)
-
-A free illustrated textbook bridging the physical and digital worlds. Learn about the history of computing, programming, the mechanics of artificial intelligence and the tools shaping everyday life. Written for adult learners who bring decades of experience and curiosity to a changing technological world.
 
 <a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
 
@@ -33,9 +27,17 @@ A creative and educational community for those who love mathematics, data scienc
 
 Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
 
+<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-rock.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
+
+*Dedicated to my mom and her generation, who paved the way for all of us.*
+
+**[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)** · [Textbook repository](https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors)
+
+A free illustrated textbook bridging the physical and digital worlds. Learn about the history of computing, programming, the mechanics of artificial intelligence and the tools shaping everyday life. Written for adult learners who bring decades of experience and curiosity to a changing technological world.
+
 ## Project Alden
 
-<a href="https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started"><img src="assets/feature-project-alden.svg" width="100%" alt="Project Alden: a long-running exploration of machine intelligence."></a>
+<a href="https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started"><img src="assets/feature-project-alden-studio.jpg" width="100%" alt="Project Alden: a long-running exploration of machine intelligence."></a>
 
 My coding journey began in 2008. Long before today's large language models, I had begun synthesizing a vision of a cognitive agent in my own thinking. LLMs eventually gave me a computational medium through which I could develop that vision into Project Alden.
 
@@ -50,8 +52,6 @@ Today, Alden is an independent research and development program exploring AI age
 <p align="center">
   <a href="assets/film/two-way-mirror-original.mp4"><img src="assets/film/two-way-mirror-hd.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
 </p>
-
-**[Explore Project Alden on GitHub](https://github.com/sophlaugh/Project-Alden)**
 
 **Explore the published research:**
 
