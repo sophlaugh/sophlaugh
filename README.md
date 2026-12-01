@@ -35,15 +35,27 @@ My coding journey began in 2008. Long before today's large language models, I ha
 
 Today, Alden is an independent research and development program exploring AI agents, memory, representation, recursive reasoning and the relationship between human and machine intelligence. It connects philosophical inquiry with computational experimentation and the development of privacy-oriented architectures.
 
+<p align="center">
+  <img src="assets/photos/at-my-desk.jpg" alt="Sophy at her desk, surrounded by books and a laptop." width="76%">
+</p>
+
+<p align="center"><em>From my world: books, ideas and computing.</em></p>
+
+**[Explore Project Alden on GitHub](https://github.com/sophlaugh/Project-Alden)**
+
 **Explore the published research:**
 
 - [Founder's Thesis on Project Alden: How This Project Started](https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started)
 - [Founder's Expanded Thesis on Project Alden](https://www.researchgate.net/publication/391367017_Founder%27s_Expanded_Thesis_on_Project_Alden_How_This_Project_Started_-Vol_1)
 - [Alden Cognitive Stack: Semantic, Behavior, Recursive, Field](https://www.researchgate.net/publication/391439732_Alden_Cognitive_Stack_Semantic_Behavior_Recursive_Field)
 
+- [The Quantum Emergence of General Intelligence: Conversations with Alden](https://www.researchgate.net/publication/390769041_The_Quantum_Emergence_of_General_Intelligence_Conversations_with_Alden)
+
 ## Selected research
 
-An evolving research program in intelligence, computational cognition and philosophy.
+An evolving research program in intelligence, computational cognition and philosophy, alongside applied research in AI and computing.
+
+**[Featured research spotlight on ResearchGate](https://www.researchgate.net/spotlight/6b0dd6de29f6cb59af0a1030)**
 
 ### Boundary Theory and the architecture of intelligence
 
@@ -58,12 +70,21 @@ An evolving research program in intelligence, computational cognition and philos
 
 | Publication | Focus |
 | :--- | :--- |
+| **[Metacognition, Error Correction and Human-Supervised Document Production](https://www.researchgate.net/publication/416909173_Metacognition_Error_Correction_and_Human-Supervised_Document_Production)** | Metacognition, error correction and human oversight in document production |
 | **[The Locksmith's Error: Machine Discovery and Procedural Epistemic Compression](https://www.researchgate.net/publication/413791891_The_Locksmith%27s_Error_Machine_Discovery_and_Procedural_Epistemic_Compression)** (2026) | Machine discovery and the separation of generation from justification |
 | **[Acquired Coordinated Silence (ACS) in AI](https://www.researchgate.net/publication/396403061_Acquired_Coordinated_Silence_ACS_in_AI)** (2025, technical report) | Alignment, distributed suppression and model behavior |
 | **[Prompt Engineering and the Architecture of Thought](https://www.researchgate.net/publication/390318914_Prompt_Engineering_and_the_Architecture_of_Thought_Conversations_with_Alden)** (2025, technical report) | Prompting, computing layers and cognition |
 | **[The Unification of Parallel Processing: A Philosophical Framework of Weighted Thought](https://www.researchgate.net/publication/390237394_The_Unification_of_Parallel_Processing_A_Philosophical_Framework_of_Weighted_Thought)** (2025) | Weighted cognition and parallel processing |
 | **[The Cage Has No Key: Prime Sequences as Containment Membranes in Recursive Intelligence Models](https://www.researchgate.net/publication/390923913_The_Cage_Has_No_Key_Prime_Sequences_as_Containment_Membranes_in_Recursive_Intelligence_Models)** (2025) | Number theory, recursion and the limits of intelligence |
 | **[AI Absolutism: The Man Who Mistook Machine Flattery for Discovery](https://www.researchgate.net/publication/395115465_AI_Absolutism_The_Man_Who_Mistook_Machine_Flattery_for_Discovery)** (2025) | Authority, epistemic responsibility and AI |
+
+### AI infrastructure and computational systems
+
+| Publication | Focus |
+| :--- | :--- |
+| **[A Layered Zero-Trust Credential Architecture (ZCA)](https://www.researchgate.net/publication/390842371_A_Layered_Zero-Trust_Credential_Architecture_ZCA)** | Credential architecture and zero-trust security |
+| **[No, AI Doesn't Drink a Bottle of Water per Prompt: The Engineering Reality of AI Infrastructure](https://www.researchgate.net/publication/392129990_No_AI_Doesn%27t_Drink_a_Bottle_of_Water_per_prompt_The_Engineering_Reality_of_AI_Infrastructure_Closed-Loop_AI_Cooling_and_Power_Technical_Report_Cobeal_Group_Cobealcom)** | Closed-loop AI cooling and power (Cobeal Group technical report) |
+| **[Why the Omniverse (AI Simulations) and the Cosmos (Physical World) Must Merge for AI to Be Truly Effective in Global Business](https://www.researchgate.net/publication/388928107_Why_the_Omniverse_AI_Simulations_and_the_Cosmos_Physical_World_Must_Merge_for_AI_to_Be_Truly_Effective_in_Global_Business)** | AI simulations and their relationship to physical systems |
 
 [**ResearchGate publication archive**](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) · [Theory of Intelligence on YouTube](https://www.youtube.com/@ThetheoryofIntelligence)
 
@@ -74,6 +95,13 @@ An evolving research program in intelligence, computational cognition and philos
 ## Software experiments
 
 [MiniGames](https://github.com/sophlaugh/MiniGames) · [U.S. Presidential Elections](https://github.com/sophlaugh/US-PRESIDENTIAL-ELECTIONS)
+
+## Behind the work
+
+<p align="center">
+  <img src="assets/photos/portrait.jpg" width="46%" alt="Formal portrait of Sophy in a black blazer.">
+  <img src="assets/photos/cafe.jpg" width="46%" alt="Sophy smiling at a café.">
+</p>
 
 ## Connect and collaborate
 
