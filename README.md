@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-neon-studio.jpg" alt="Sophy in her neon creative coding studio with the GitHub Octocat and github.com/sophlaugh." width="100%">
+  <img src="assets/profile-editorial.jpg" alt="Sophy in a warm library workspace, with GitHub and github.com/sophlaugh." width="100%">
 </p>
 
 <h1 align="center">Dr. Sophy M. Laughing</h1>
@@ -27,7 +27,7 @@ A creative and educational community for those who love mathematics, data scienc
 
 Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
 
-<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-rock.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
+<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-editorial.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
 
 *Dedicated to my mom and her generation, who paved the way for all of us.*
 
