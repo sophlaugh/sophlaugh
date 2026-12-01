@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-personal-library.jpg" alt="Sophy seated comfortably in her personal library, with GitHub and github.com/sophlaugh." width="100%">
+  <img src="assets/profile-library-clean.jpg" alt="Sophy seated comfortably in her personal library, with GitHub and github.com/sophlaugh." width="100%">
 </p>
 
 <h1 align="center">Dr. Sophy M. Laughing</h1>
