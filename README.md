@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="Dr. Sophy M. Laughing — applied AI engineer and independent researcher. Computing, mathematics, intelligence and philosophy." width="100%">
+  <img src="assets/profile-neon-studio.jpg" alt="Sophy in her neon creative coding studio with the GitHub Octocat and github.com/sophlaugh." width="100%">
 </p>
+
+<h1 align="center">Dr. Sophy M. Laughing</h1>
+
+<p align="center"><strong>Applied AI Engineer · Independent Researcher</strong></p>
+
+<p align="center"><em>Learning through creation.</em></p>
 
 <p align="center">
   <a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><strong>AI for Seniors</strong></a> ·
