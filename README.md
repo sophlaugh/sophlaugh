@@ -41,6 +41,14 @@ Today, Alden is an independent research and development program exploring AI age
 
 <p align="center"><em>From my world: books, ideas and computing.</em></p>
 
+### The Two-Way Mirror
+
+<p align="center">
+  <a href="assets/film/two-way-mirror.mp4"><img src="assets/film/two-way-mirror.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
+</p>
+
+<p align="center"><em>A short visual exploration of human-machine interfaces.</em></p>
+
 **[Explore Project Alden on GitHub](https://github.com/sophlaugh/Project-Alden)**
 
 **Explore the published research:**
