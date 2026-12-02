@@ -109,7 +109,6 @@ An evolving research program in intelligence, computational cognition and philos
 ## Behind the work
 
 <p align="center">
-  <img src="assets/photos/portrait.jpg" width="46%" alt="Formal portrait of Sophy in a black blazer.">
   <img src="assets/photos/cafe.jpg" width="46%" alt="Sophy smiling at a café.">
 </p>
 
