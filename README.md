@@ -64,7 +64,7 @@ Today, Alden is an independent research and development program exploring AI age
 
 ## HAOT Explorer
 
-<a href="https://github.com/sophlaugh/HAOT-explorer"><img src="assets/feature-haot-explorer.svg" width="100%" alt="HAOT Explorer: Human–AI Operator Taxonomy. How do we operate with AI? Twelve dimensions of observable interaction."></a>
+<a href="https://github.com/sophlaugh/HAOT-explorer"><img src="assets/feature-haot-portrait.jpg" width="100%" alt="HAOT Explorer: Human–AI Operator Taxonomy. How do we operate with AI? Twelve dimensions of observable interaction."></a>
 
 **[Explore HAOT](https://github.com/sophlaugh/HAOT-explorer)** · [Research baseline](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/research-baseline.md) · [Metacode and methodology](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/methodology.md) · [Download the program](https://github.com/sophlaugh/HAOT-explorer/archive/refs/heads/main.zip)
 
