@@ -12,6 +12,7 @@
   <a href="https://sophlaugh.github.io/LoveDataScience-/"><strong>LoveDataScience</strong></a> ·
   <a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><strong>AI for Seniors</strong></a> ·
   <a href="#project-alden"><strong>Project Alden</strong></a> ·
+  <a href="#haot-explorer"><strong>HAOT Explorer</strong></a> ·
   <a href="#selected-research"><strong>Research</strong></a>
 </p>
 
@@ -60,6 +61,16 @@ Today, Alden is an independent research and development program exploring AI age
 - [Alden Cognitive Stack: Semantic, Behavior, Recursive, Field](https://www.researchgate.net/publication/391439732_Alden_Cognitive_Stack_Semantic_Behavior_Recursive_Field)
 
 - [The Quantum Emergence of General Intelligence: Conversations with Alden](https://www.researchgate.net/publication/390769041_The_Quantum_Emergence_of_General_Intelligence_Conversations_with_Alden)
+
+## HAOT Explorer
+
+<a href="https://github.com/sophlaugh/HAOT-explorer"><img src="assets/feature-haot-explorer.svg" width="100%" alt="HAOT Explorer: Human–AI Operator Taxonomy. How do we operate with AI? Twelve dimensions of observable interaction."></a>
+
+**[Explore HAOT](https://github.com/sophlaugh/HAOT-explorer)** · [Research baseline](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/research-baseline.md) · [Metacode and methodology](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/methodology.md) · [Download the program](https://github.com/sophlaugh/HAOT-explorer/archive/refs/heads/main.zip)
+
+HAOT began with a question about how we operate alongside language models: what happens when human intent, judgment and intervention (upcode) interact with machine computation (downcode)? The inquiry developed into a twelve-dimensional taxonomy of observable human–AI operating behaviors, including abstraction, recursion, error correction, epistemic verification and metacognition.
+
+HAOT Explorer is an open research environment for examining interaction transcripts, reviewing behavioral evidence and reproducing preliminary analyses in a browser or terminal. The project includes its originating conversation excerpts, open-access research, a comparative analysis of existing frameworks and an empirical validation roadmap. The taxonomy is a conceptual research baseline; the software is experimental and does not assign validated operator rankings.
 
 ## Selected research
 
