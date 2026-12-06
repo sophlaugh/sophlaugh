@@ -24,8 +24,9 @@ def get_public_repos():
 
 def main():
     original = README.read_text(encoding="utf-8")
-    if original.count(START) != 1 or original.count(END) != 1:
-        raise ValueError("Expected exactly one pair of project markers")
+    if (original.count(START) != 1 or original.count(END) != 1
+            or original.index(START) >= original.index(END)):
+        raise ValueError("Expected exactly one ordered pair of project markers")
     entries = []
     for repo in get_public_repos()[:8]:
         name = repo["name"].replace("|", "\\|")

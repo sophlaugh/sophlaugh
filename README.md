@@ -115,7 +115,9 @@ An evolving research program in intelligence, computational cognition and philos
 
 ## Software experiments
 
+<!-- PUBLIC_PROJECTS_START -->
 [MiniGames](https://github.com/sophlaugh/MiniGames) · [U.S. Presidential Elections](https://github.com/sophlaugh/US-PRESIDENTIAL-ELECTIONS)
+<!-- PUBLIC_PROJECTS_END -->
 
 ## Behind the work
 
