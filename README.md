@@ -1,3 +1,13 @@
+## Featured strategic security update | December 7, 2026
+
+<a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
+
+**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the full technical paper (Word)](https://github.com/sophlaugh/immediate-strategic-security-update/raw/refs/heads/main/docs/Post_Quantum_Security_Public_Technical_Briefing.docx)**
+
+The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
+
+---
+
 <p align="center">
   <img src="assets/profile-library-clean.jpg" alt="Sophy seated comfortably in her personal library, with GitHub and github.com/sophlaugh." width="100%">
 </p>
