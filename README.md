@@ -2,7 +2,7 @@
 
 <a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
 
-**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the full technical paper (Word)](https://github.com/sophlaugh/immediate-strategic-security-update/raw/refs/heads/main/docs/Post_Quantum_Security_Public_Technical_Briefing.docx)**
+**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
 
 The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
 
