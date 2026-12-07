@@ -2,7 +2,7 @@
 
 <a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
 
-**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
+**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Published white paper on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
 
 The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
 
@@ -87,6 +87,12 @@ HAOT Explorer is an open research environment for examining interaction transcri
 An evolving research program in intelligence, computational cognition and philosophy, alongside applied research in AI and computing.
 
 **[Featured research spotlight on ResearchGate](https://www.researchgate.net/spotlight/6b0dd6de29f6cb59af0a1030)**
+
+### Cybersecurity and post-quantum cryptography
+
+| Publication | Focus |
+| :--- | :--- |
+| **[The Post-Quantum Security Transition: Public Technical Briefing and Immediate Implementation Roadmap](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)** (December 2026, technical report) | Post-quantum cryptography, cryptographic agility, risk assessment and immediate implementation. [GitHub briefing and resources](https://github.com/sophlaugh/immediate-strategic-security-update) · [Download PDF](https://github.com/sophlaugh/immediate-strategic-security-update/raw/refs/heads/main/docs/Post-Quantum-Security-Transition-White-Paper-Laughing.pdf) |
 
 ### Boundary Theory and the architecture of intelligence
 
