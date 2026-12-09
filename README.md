@@ -1,3 +1,15 @@
+## 🎄 Merry Christmas & Feliz Navidad!
+
+<p align="center">🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵</p>
+
+<p align="center"><strong>Christmas is too sparkly. Said no one. Ever.</strong></p>
+
+<p align="center">Art, mathematics, code and a little Christmas magic.</p>
+
+<p align="center"><a href="https://github.com/sophlaugh/christmas-2026"><strong>🎁 Visit Christmas 2026 | R46 Christmas Workshop</strong></a></p>
+
+---
+
 ## Featured strategic security update | December 7, 2026
 
 <a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
