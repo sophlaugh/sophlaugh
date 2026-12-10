@@ -1,27 +1,3 @@
-## 🎄 Merry Christmas & Feliz Navidad!
-
-<a href="https://github.com/sophlaugh/christmas-2026"><img src="assets/0C3FD2AE-E77A-4FD0-912E-A78974341400.png" width="100%" alt="Christmas 2026 with Soph Laugh"></a>
-
-<p align="center">🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵</p>
-
-<p align="center"><strong>Christmas is too sparkly. Said no one. Ever.</strong></p>
-
-<p align="center">Art, mathematics, code and a little Christmas magic.</p>
-
-<p align="center"><a href="https://github.com/sophlaugh/christmas-2026"><strong>🎁 Visit Christmas 2026 | R46 Christmas Workshop</strong></a></p>
-
----
-
-## Featured strategic security update | December 7, 2026
-
-<a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
-
-**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Published white paper on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
-
-The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
-
----
-
 <p align="center">
   <img src="assets/profile-library-clean.jpg" alt="Sophy seated comfortably in her personal library, with GitHub and github.com/sophlaugh." width="100%">
 </p>
@@ -42,6 +18,22 @@ The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic
 
 I develop AI applications, computational experiments and educational resources. My research explores the architecture of intelligence in human and machine systems, with particular attention to representation, epistemic weighting, recursion and boundaries. I believe computing becomes more accessible when we can see the mathematics, understand the mechanisms and reproduce the results ourselves.
 
+---
+
+## 🎄 Merry Christmas & Feliz Navidad!
+
+<a href="https://github.com/sophlaugh/christmas-2026"><img src="assets/0C3FD2AE-E77A-4FD0-912E-A78974341400.png" width="100%" alt="Christmas 2026 with Soph Laugh"></a>
+
+<p align="center">🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵</p>
+
+<p align="center"><strong>Christmas is too sparkly. Said no one. Ever.</strong></p>
+
+<p align="center">Art, mathematics, code and a little Christmas magic.</p>
+
+<p align="center"><a href="https://github.com/sophlaugh/christmas-2026"><strong>🎁 Visit Christmas 2026 | R46 Christmas Workshop</strong></a></p>
+
+---
+
 ## Learn, create and explore
 
 <a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
@@ -59,6 +51,18 @@ Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/
 **[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)** · [Textbook repository](https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors)
 
 A free illustrated textbook bridging the physical and digital worlds. Learn about the history of computing, programming, the mechanics of artificial intelligence and the tools shaping everyday life. Written for adult learners who bring decades of experience and curiosity to a changing technological world.
+
+---
+
+## Featured strategic security update | December 7, 2026
+
+<a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
+
+**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Published white paper on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
+
+The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
+
+---
 
 ## Project Alden
 
