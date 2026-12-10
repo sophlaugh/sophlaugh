@@ -1,5 +1,7 @@
 ## 🎄 Merry Christmas & Feliz Navidad!
 
+<a href="https://github.com/sophlaugh/christmas-2026"><img src="assets/0C3FD2AE-E77A-4FD0-912E-A78974341400.png" width="100%" alt="Christmas 2026 with Soph Laugh"></a>
+
 <p align="center">🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵</p>
 
 <p align="center"><strong>Christmas is too sparkly. Said no one. Ever.</strong></p>
