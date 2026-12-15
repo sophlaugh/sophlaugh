@@ -28,9 +28,6 @@ My work lives at the meeting point of that real-world leadership and frontier te
 | **A developer** | [HAOT Explorer](#haot-explorer) · [Software and experiments](#software-and-experiments) |
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
 
-<!-- Seasonal strip: remove after January 6, 2027 -->
-<p align="center"><a href="https://github.com/sophlaugh/christmas-2026"><img src="assets/0C3FD2AE-E77A-4FD0-912E-A78974341400.png" width="60%" alt="Christmas 2026 with Soph Laugh"></a><br><sub>🎄 <a href="https://github.com/sophlaugh/christmas-2026">Merry Christmas &amp; Feliz Navidad · visit the R46 Christmas Workshop</a></sub></p>
-
 ---
 
 ## Critical infrastructure and enterprise
