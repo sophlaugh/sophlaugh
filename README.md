@@ -17,7 +17,7 @@
   <a href="#connect-and-collaborate"><strong>Connect</strong></a>
 </p>
 
-I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Hollsten Enterprises, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
+I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Cobeal Systems, Inc., Cobeal's proprietary critical artificial intelligence platform, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
 
 My work lives at the meeting point of that real-world leadership and frontier technology. I hold a Master of Business Administration and a doctorate in applied and professional ethics, and I study how intelligence works in human and machine systems: representation, epistemic weighting, recursion and boundaries. I build to understand. I design, test and iterate across many levels at once, and I publish the mathematics and the code so others can see the mechanisms and reproduce the results themselves.
 
