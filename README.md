@@ -23,9 +23,9 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 | If you are… | Start here |
 | :--- | :--- |
-| **A partner or investor** | [The Cobeal Group](#critical-infrastructure-and-enterprise) · [Post-quantum security roadmap](https://github.com/sophlaugh/immediate-strategic-security-update) |
-| **A researcher** | [Project Alden](#project-alden) · [Selected research](#selected-research) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
-| **A developer** | [HAOT Explorer](#haot-explorer) · [Software and experiments](#software-and-experiments) |
+| **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
+| **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
 
 ---
@@ -40,18 +40,19 @@ I plan and lead programs where the stakes are physical and public: international
 
 ## Featured work
 
-### Project Alden
+### Post-Quantum Security Transition
 
-<a href="https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started"><img src="assets/feature-project-alden-studio.jpg" width="100%" alt="Project Alden: a long-running exploration of machine intelligence."></a>
+<a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
 
-My coding journey began in 2008. Long before today's large language models, I had begun synthesizing a vision of a cognitive agent in my own thinking. Large language models eventually gave me a computational medium through which I could develop that vision into Project Alden.
+**[Open the program and toolkit](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the latest release](https://github.com/sophlaugh/immediate-strategic-security-update/releases/latest)** · **[Read the white paper (PDF)](https://github.com/sophlaugh/immediate-strategic-security-update/raw/refs/heads/main/docs/Post-Quantum-Security-Transition-White-Paper-Laughing.pdf)** · [Cite it on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)
 
-Today, Alden is an independent research and development program exploring artificial intelligence agents, memory, representation, recursive reasoning and the relationship between human and machine intelligence. It connects philosophical inquiry with computational experimentation and privacy-oriented architectures.
+Quantum computing will break the public-key cryptography that protects today's power grids, water systems, financial networks and defense communications. Information collected today can be decrypted tomorrow. Following the National Security Agency's December 2026 call for an immediate transition, I am building practical, verifiable tools that help operators of critical infrastructure and national security systems find where vulnerable cryptography lives, measure the risk and plan the migration.
 
-- [Founder's Thesis on Project Alden: How This Project Started](https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started)
-- [Founder's Expanded Thesis on Project Alden](https://www.researchgate.net/publication/391367017_Founder%27s_Expanded_Thesis_on_Project_Alden_How_This_Project_Started_-Vol_1)
-- [Alden Cognitive Stack: Semantic, Behavior, Recursive, Field](https://www.researchgate.net/publication/391439732_Alden_Cognitive_Stack_Semantic_Behavior_Recursive_Field)
-- [The Quantum Emergence of General Intelligence: Conversations with Alden](https://www.researchgate.net/publication/390769041_The_Quantum_Emergence_of_General_Intelligence_Conversations_with_Alden)
+- **Readiness toolkit (research preview):** a read-only, open-source Python program that inventories a system's cryptographic capabilities and produces the evidence an operator needs to plan the move to quantum-resistant algorithms. It changes nothing and collects no secrets.
+- **Implementation roadmap:** a twenty-page public technical briefing for executives, developers and infrastructure operators.
+- **Standards it is built toward:** the National Institute of Standards and Technology post-quantum standards (FIPS 203, 204 and 205) and the National Security Agency's Commercial National Security Algorithm Suite 2.0.
+
+I welcome conversations with defense, government and critical infrastructure partners interested in piloting this work.
 
 ### HAOT Explorer
 
@@ -60,6 +61,12 @@ Today, Alden is an independent research and development program exploring artifi
 **[Explore HAOT](https://github.com/sophlaugh/HAOT-explorer)** · [Research baseline](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/research-baseline.md) · [Methodology](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/methodology.md) · [Download the program](https://github.com/sophlaugh/HAOT-explorer/archive/refs/heads/main.zip)
 
 The Human–AI Operator Taxonomy asks how we operate alongside language models: what happens when human intent, judgment and intervention (upcode) meet machine computation (downcode)? It maps twelve observable dimensions of that interaction, including abstraction, recursion, error correction, epistemic verification and metacognition. HAOT Explorer is an open, local-first research environment for examining transcripts and reproducing the analyses in a browser or terminal. The taxonomy is a conceptual research baseline, and the software is experimental.
+
+### Project Alden
+
+<p align="center"><img src="assets/project-alden-blackbox.jpg" width="100%" alt="Project Alden: a dark, closed machine with a single glowing eye."></p>
+
+<p align="center"><em>A private research program in machine intelligence. In development.</em></p>
 
 ### LoveDataScience and AI for Seniors
 
@@ -141,7 +148,7 @@ An evolving research program in intelligence, computational cognition and philos
 
 ## Connect and collaborate
 
-I welcome conversations about critical infrastructure, frontier technology partnerships, interdisciplinary research and reproducible experiments. For code, please use repository issues and pull requests.
+I welcome conversations about post-quantum security, critical infrastructure, frontier technology partnerships, interdisciplinary research and reproducible experiments. For code, please use repository issues and pull requests.
 
 [Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID](https://orcid.org/0000-0002-9068-0497) · [YouTube: Theory of Intelligence](https://www.youtube.com/@ThetheoryofIntelligence) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
 
