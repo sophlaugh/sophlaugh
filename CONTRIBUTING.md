@@ -2,7 +2,7 @@
 
 Thanks for exploring my engineering and research work.
 
-This repository is a public GitHub profile, not the source tree for Alden, Ava, or Cobeal Systems. Contributions here should improve public documentation, accessibility, links, or the profile automation.
+This repository is a public GitHub profile, not the source tree for Alden, Ava, or Cobeal Systems. Contributions here should improve public documentation, accessibility, or links.
 
 ## How to contribute
 
