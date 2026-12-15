@@ -1,104 +1,84 @@
+
 <p align="center">
   <img src="assets/profile-library-clean.jpg" alt="Sophy seated comfortably in her personal library, with GitHub and github.com/sophlaugh." width="100%">
 </p>
 
 <h1 align="center">Dr. Sophy M. Laughing</h1>
 
-<p align="center"><strong>Applied AI Engineer · Independent Researcher</strong></p>
+<p align="center"><strong>Chief Executive Officer · Critical Infrastructure Master Planner · Philosopher · Researcher · Data Scientist</strong></p>
 
-<p align="center"><em>Learning through creation.</em></p>
+<p align="center"><em>Where critical infrastructure meets frontier technology.</em></p>
 
 <p align="center">
+  <a href="#featured-work"><strong>Featured work</strong></a> ·
+  <a href="#selected-research"><strong>Research</strong></a> ·
+  <a href="#software-and-experiments"><strong>Software</strong></a> ·
   <a href="https://sophlaugh.github.io/LoveDataScience-/"><strong>LoveDataScience</strong></a> ·
-  <a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><strong>AI for Seniors</strong></a> ·
-  <a href="#project-alden"><strong>Project Alden</strong></a> ·
-  <a href="#haot-explorer"><strong>HAOT Explorer</strong></a> ·
-  <a href="#selected-research"><strong>Research</strong></a>
+  <a href="#connect-and-collaborate"><strong>Connect</strong></a>
 </p>
 
-I develop AI applications, computational experiments and educational resources. My research explores the architecture of intelligence in human and machine systems, with particular attention to representation, epistemic weighting, recursion and boundaries. I believe computing becomes more accessible when we can see the mathematics, understand the mechanisms and reproduce the results ourselves.
+I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Hollsten Enterprises, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
+
+My work lives at the meeting point of that real-world leadership and frontier technology. I hold a Master of Business Administration and a doctorate in applied and professional ethics, and I study how intelligence works in human and machine systems: representation, epistemic weighting, recursion and boundaries. I build to understand. I design, test and iterate across many levels at once, and I publish the mathematics and the code so others can see the mechanisms and reproduce the results themselves.
+
+| If you are… | Start here |
+| :--- | :--- |
+| **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
+| **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
+| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
 
 ---
 
-## 🎄 Merry Christmas & Feliz Navidad!
+## Critical infrastructure and enterprise
 
-<a href="https://github.com/sophlaugh/christmas-2026"><img src="assets/0C3FD2AE-E77A-4FD0-912E-A78974341400.png" width="100%" alt="Christmas 2026 with Soph Laugh"></a>
+I plan and lead programs where the stakes are physical and public: international infrastructure, circular economy facilities, state finance in Mexico, and cultural heritage work with museums and archives in France. That experience shapes everything on this page. I approach artificial intelligence, cybersecurity and data science as infrastructure: systems that must be dependable, secure, accountable and built to last.
 
-<p align="center">🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵 🔴 🟢 🟡 🔵</p>
-
-<p align="center"><strong>Christmas is too sparkly. Said no one. Ever.</strong></p>
-
-<p align="center">Art, mathematics, code and a little Christmas magic.</p>
-
-<p align="center"><a href="https://github.com/sophlaugh/christmas-2026"><strong>🎁 Visit Christmas 2026 | R46 Christmas Workshop</strong></a></p>
+[Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [Cobeal Group technical report on artificial intelligence infrastructure](https://www.researchgate.net/publication/392129990_No_AI_Doesn%27t_Drink_a_Bottle_of_Water_per_prompt_The_Engineering_Reality_of_AI_Infrastructure_Closed-Loop_AI_Cooling_and_Power_Technical_Report_Cobeal_Group_Cobealcom)
 
 ---
 
-## Learn, create and explore
+## Featured work
 
-<a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
-
-**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code and resources](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
-
-A creative and educational community for those who love mathematics, data science, AI, code, art, music and cinema. Explore computational artwork, simulations, hands-on Python experiments and free learning resources. Each published code project invites you to investigate, reproduce and extend the underlying mathematics.
-
-Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
-
-<a href="https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/"><img src="assets/feature-ai-for-seniors-editorial.jpg" width="100%" alt="AI for Seniors: free illustrated textbook for adult learners."></a>
-
-*Dedicated to my mom and her generation, who paved the way for all of us.*
-
-**[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)** · [Textbook repository](https://github.com/sophlaugh/LoveDataScience-/tree/main/AI-for-Seniors)
-
-A free illustrated textbook bridging the physical and digital worlds. Learn about the history of computing, programming, the mechanics of artificial intelligence and the tools shaping everyday life. Written for adult learners who bring decades of experience and curiosity to a changing technological world.
-
----
-
-## Featured strategic security update | December 7, 2026
+### Post-Quantum Security Transition
 
 <a href="https://github.com/sophlaugh/immediate-strategic-security-update"><img src="https://raw.githubusercontent.com/sophlaugh/immediate-strategic-security-update/main/assets/security-briefing.jpg" width="100%" alt="An Immediate &amp; Strategic Security Update: The Post-Quantum Security Transition"></a>
 
-**[Read the public briefing and implementation roadmap](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Published white paper on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)** · **[Download the official NSA advisory and guidance](https://github.com/sophlaugh/immediate-strategic-security-update#official-nsa-technical-guidance-and-downloads)** · **[NSA resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)**
+**[Open the program and toolkit](https://github.com/sophlaugh/immediate-strategic-security-update)** · **[Download the latest release](https://github.com/sophlaugh/immediate-strategic-security-update/releases/latest)** · **[Read the white paper (PDF)](https://github.com/sophlaugh/immediate-strategic-security-update/raw/refs/heads/main/docs/Post-Quantum-Security-Transition-White-Paper-Laughing.pdf)** · [Cite it on ResearchGate](https://www.researchgate.net/publication/418919540_The_Post-Quantum_Security_Transition_Public_Technical_Briefing_and_Immediate_Implementation_Roadmap)
 
-The NSA's December 2 advisory and subsequent disclosures by OpenAI and Anthropic underscore the need to accelerate the transition to post-quantum cryptography. This independent briefing explains what has changed, why information generated today requires attention, and the actions individuals, developers, executives and critical infrastructure operators can take immediately.
+Quantum computing will break the public-key cryptography that protects today's power grids, water systems, financial networks and defense communications. Information collected today can be decrypted tomorrow. Following the National Security Agency's December 2026 call for an immediate transition, I am building practical, verifiable tools that help operators of critical infrastructure and national security systems find where vulnerable cryptography lives, measure the risk and plan the migration.
 
----
+- **Readiness toolkit (research preview):** a read-only, open-source Python program that inventories a system's cryptographic capabilities and produces the evidence an operator needs to plan the move to quantum-resistant algorithms. It changes nothing and collects no secrets.
+- **Implementation roadmap:** a twenty-page public technical briefing for executives, developers and infrastructure operators.
+- **Standards it is built toward:** the National Institute of Standards and Technology post-quantum standards (FIPS 203, 204 and 205) and the National Security Agency's Commercial National Security Algorithm Suite 2.0.
 
-## Project Alden
+I welcome conversations with defense, government and critical infrastructure partners interested in piloting this work.
 
-<a href="https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started"><img src="assets/feature-project-alden-studio.jpg" width="100%" alt="Project Alden: a long-running exploration of machine intelligence."></a>
-
-My coding journey began in 2008. Long before today's large language models, I had begun synthesizing a vision of a cognitive agent in my own thinking. LLMs eventually gave me a computational medium through which I could develop that vision into Project Alden.
-
-Today, Alden is an independent research and development program exploring AI agents, memory, representation, recursive reasoning and the relationship between human and machine intelligence. It connects philosophical inquiry with computational experimentation and the development of privacy-oriented architectures.
-
-<p align="center">
-  <img src="assets/photos/at-my-desk.jpg" alt="Sophy at her desk, surrounded by books and a laptop." width="76%">
-</p>
-
-<p align="center"><em>From my world: books, ideas and computing.</em></p>
-
-<p align="center">
-  <a href="assets/film/two-way-mirror-original.mp4"><img src="assets/film/two-way-mirror-hd.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
-</p>
-
-**Explore the published research:**
-
-- [Founder's Thesis on Project Alden: How This Project Started](https://www.researchgate.net/publication/391278051_Founder%27s_Thesis_on_Project_Alden_How_This_Project_Started)
-- [Founder's Expanded Thesis on Project Alden](https://www.researchgate.net/publication/391367017_Founder%27s_Expanded_Thesis_on_Project_Alden_How_This_Project_Started_-Vol_1)
-- [Alden Cognitive Stack: Semantic, Behavior, Recursive, Field](https://www.researchgate.net/publication/391439732_Alden_Cognitive_Stack_Semantic_Behavior_Recursive_Field)
-
-- [The Quantum Emergence of General Intelligence: Conversations with Alden](https://www.researchgate.net/publication/390769041_The_Quantum_Emergence_of_General_Intelligence_Conversations_with_Alden)
-
-## HAOT Explorer
+### HAOT Explorer
 
 <a href="https://github.com/sophlaugh/HAOT-explorer"><img src="assets/feature-haot-portrait.jpg" width="100%" alt="HAOT Explorer: Human–AI Operator Taxonomy. How do we operate with AI? Twelve dimensions of observable interaction."></a>
 
-**[Explore HAOT](https://github.com/sophlaugh/HAOT-explorer)** · [Research baseline](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/research-baseline.md) · [Metacode and methodology](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/methodology.md) · [Download the program](https://github.com/sophlaugh/HAOT-explorer/archive/refs/heads/main.zip)
+**[Explore HAOT](https://github.com/sophlaugh/HAOT-explorer)** · [Research baseline](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/research-baseline.md) · [Methodology](https://github.com/sophlaugh/HAOT-explorer/blob/main/docs/methodology.md) · [Download the program](https://github.com/sophlaugh/HAOT-explorer/archive/refs/heads/main.zip)
 
-HAOT began with a question about how we operate alongside language models: what happens when human intent, judgment and intervention (upcode) interact with machine computation (downcode)? The inquiry developed into a twelve-dimensional taxonomy of observable human–AI operating behaviors, including abstraction, recursion, error correction, epistemic verification and metacognition.
+The Human–AI Operator Taxonomy asks how we operate alongside language models: what happens when human intent, judgment and intervention (upcode) meet machine computation (downcode)? It maps twelve observable dimensions of that interaction, including abstraction, recursion, error correction, epistemic verification and metacognition. HAOT Explorer is an open, local-first research environment for examining transcripts and reproducing the analyses in a browser or terminal. The taxonomy is a conceptual research baseline, and the software is experimental.
 
-HAOT Explorer is an open research environment for examining interaction transcripts, reviewing behavioral evidence and reproducing preliminary analyses in a browser or terminal. The project includes its originating conversation excerpts, open-access research, a comparative analysis of existing frameworks and an empirical validation roadmap. The taxonomy is a conceptual research baseline; the software is experimental and does not assign validated operator rankings.
+### Project Alden
+
+<p align="center"><img src="assets/project-alden-blackbox.jpg" width="100%" alt="Project Alden: a dark, closed machine with a single glowing eye."></p>
+
+<p align="center"><em>A private research program in machine intelligence. In development.</em></p>
+
+### LoveDataScience and AI for Seniors
+
+<a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
+
+**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/) · **[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)**
+
+A creative and educational community for people who love mathematics, data science, artificial intelligence, code, art, music and cinema. Every published project invites you to investigate, reproduce and extend the underlying mathematics. Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
+
+*AI for Seniors is a free illustrated textbook, dedicated to my mom and her generation, who paved the way for all of us.*
+
+---
 
 ## Selected research
 
@@ -143,24 +123,33 @@ An evolving research program in intelligence, computational cognition and philos
 
 [**ResearchGate publication archive**](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) · [Theory of Intelligence on YouTube](https://www.youtube.com/@ThetheoryofIntelligence)
 
-## Technical areas
+## Software and experiments
 
-`Python` · `Language models` · `AI agents` · `Retrieval-augmented generation` · `Model evaluation` · `NumPy` · `REST APIs` · `SQLite` · `Git/GitHub` · `Linux` · `Computational visualization`
+<!-- PUBLIC_PROJECTS_START -->
+- **[HAOT Explorer](https://github.com/sophlaugh/HAOT-explorer)** — Human–AI Operator Taxonomy research environment (browser and terminal, local-first)
+- **[Post-Quantum Security Transition](https://github.com/sophlaugh/immediate-strategic-security-update)** — public briefing, toolkit and implementation roadmap for post-quantum cryptography
+- **[3Dbooks](https://github.com/sophlaugh/3Dbooks)** — original books as immersive, interactive learning environments
+- **[Agent Video Editor](https://github.com/sophlaugh/agent-video-editor)** — early multi-agent video editing workbench
+- **[LoveDataScience](https://github.com/sophlaugh/LoveDataScience-)** — reproducible Python experiments in mathematics, data science and creative computing
+<!-- PUBLIC_PROJECTS_END -->
 
-## Software experiments
-
-[MiniGames](https://github.com/sophlaugh/MiniGames) · [U.S. Presidential Elections](https://github.com/sophlaugh/US-PRESIDENTIAL-ELECTIONS)
+**Technical areas:** `Critical infrastructure planning` · `Post-quantum security` · `Python` · `Data science` · `Language models` · `Artificial intelligence agents` · `Model evaluation` · `Computational visualization` · `Linux`
 
 ## Behind the work
 
 <p align="center">
+  <img src="assets/photos/at-my-desk.jpg" alt="Sophy at her desk, surrounded by books and a laptop." width="46%">
   <img src="assets/photos/cafe.jpg" width="46%" alt="Sophy smiling at a café.">
+</p>
+
+<p align="center">
+  <a href="assets/film/two-way-mirror-original.mp4"><img src="assets/film/two-way-mirror-hd.gif" width="76%" alt="The Two-Way Mirror: a silent cinematic vignette exploring the relationship between the observer and the observed."></a>
 </p>
 
 ## Connect and collaborate
 
-I welcome interdisciplinary research discussions, reproducible experiments and focused software contributions. Use repository issues and pull requests to share technical questions or improvements.
+I welcome conversations about post-quantum security, critical infrastructure, frontier technology partnerships, interdisciplinary research and reproducible experiments. For code, please use repository issues and pull requests.
 
-[Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [Instagram](https://www.instagram.com/lovedatascience/)
+[Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID](https://orcid.org/0000-0002-9068-0497) · [YouTube: Theory of Intelligence](https://www.youtube.com/@ThetheoryofIntelligence) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
 
-<p align="center"><strong>Learn through creation. ❤️</strong></p>
+<p align="center"><strong>Learning through creation. ❤️</strong></p>
