@@ -153,3 +153,5 @@ I welcome conversations about post-quantum security, critical infrastructure, fr
 [Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID](https://orcid.org/0000-0002-9068-0497) · [YouTube: Theory of Intelligence](https://www.youtube.com/@ThetheoryofIntelligence) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
 
 <p align="center"><strong>Learning through creation. ❤️</strong></p>
+
+<p align="center"><sub>© 2026 Sophy M. Laughing. All rights reserved.</sub></p>
