@@ -10,11 +10,16 @@
 <p align="center"><em>Where critical infrastructure meets frontier technology.</em></p>
 
 <p align="center">
+  <a href="https://github.com/COBEAL"><strong>Cobeal</strong></a> ·
   <a href="#featured-work"><strong>Featured work</strong></a> ·
   <a href="#selected-research"><strong>Research</strong></a> ·
   <a href="#software-and-experiments"><strong>Software</strong></a> ·
   <a href="https://sophlaugh.github.io/LoveDataScience-/"><strong>LoveDataScience</strong></a> ·
   <a href="#connect-and-collaborate"><strong>Connect</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/COBEAL"><img src="assets/cobeal-banner.png" alt="Cobeal: trusted EPCIC partner for critical infrastructure. Visit Cobeal on GitHub." width="100%"></a>
 </p>
 
 I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Cobeal Systems, Inc., Cobeal's proprietary critical artificial intelligence platform, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
@@ -42,7 +47,7 @@ I plan and lead programs where the stakes are physical and public: international
 
 ### Cobeal
 
-<a href="https://github.com/COBEAL"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/cobeal-banner.png" width="100%" alt="Cobeal: trusted EPCIC partner for critical infrastructure"></a>
+<a href="https://github.com/COBEAL"><img src="assets/cobeal-banner.png" width="100%" alt="Cobeal: trusted EPCIC partner for critical infrastructure"></a>
 
 **[Visit Cobeal on GitHub](https://github.com/COBEAL)** · **[Explore our capabilities](https://cobeal.github.io)** · [cobeal.com](https://cobeal.com)
 
