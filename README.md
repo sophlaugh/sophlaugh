@@ -23,7 +23,7 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 | If you are… | Start here |
 | :--- | :--- |
-| **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A defense, government or infrastructure partner** | [Cobeal](https://github.com/COBEAL) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
 | **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
@@ -39,6 +39,14 @@ I plan and lead programs where the stakes are physical and public: international
 ---
 
 ## Featured work
+
+### Cobeal
+
+<a href="https://github.com/COBEAL"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/cobeal-banner.png" width="100%" alt="Cobeal: trusted EPCIC partner for critical infrastructure"></a>
+
+**[Visit Cobeal on GitHub](https://github.com/COBEAL)** · **[Explore our capabilities](https://cobeal.github.io)** · [cobeal.com](https://cobeal.com)
+
+I lead The Cobeal Group and Cobeal Systems, Inc. Founded in 1963, Cobeal engineers, procures, constructs, installs, commissions and maintains the controlled environments that critical work depends on: vaults and preservation, cleanrooms and biosafety, defense infrastructure and circular economy facilities that turn waste into local value. Cobeal Systems builds Cobeal's proprietary critical artificial intelligence platform. The work that follows on this page supports Cobeal and the programs I lead.
 
 ### Post-Quantum Security Transition
 
