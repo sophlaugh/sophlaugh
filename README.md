@@ -47,6 +47,14 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 [Read the essay](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md) · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.pdf)
 
+**[Part 2 · This.](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md)** · December 24, 2026 · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-this-part-2.pdf)
+
+*In case you’re wondering what This sounds like…* 🎤
+
+[![Soph Laugh at the microphone — Sweet With a Little Heat](blog/images/sweet-with-a-little-heat.png)](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT)
+
+[🎧 **Sweet With a Little Heat** on Spotify](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT) · [Apple Music](https://music.apple.com/us/album/sweet-with-a-little-heat-single/6842938414)
+
 ## Critical infrastructure and enterprise
 
 I plan and lead programs where the stakes are physical and public: international infrastructure, circular economy facilities, state finance in Mexico, and cultural heritage work with museums and archives in France. That experience shapes everything on this page. I approach artificial intelligence, cybersecurity and data science as infrastructure: systems that must be dependable, secure, accountable and built to last.
