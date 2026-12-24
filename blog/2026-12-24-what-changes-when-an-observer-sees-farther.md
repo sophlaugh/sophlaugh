@@ -115,4 +115,14 @@ I explored them by myself for decades, and today I can explore them alongside co
 
 ---
 
+### Related papers on ResearchGate
+
+- [The Locksmith's Error: Machine Discovery and Procedural Epistemic Compression](https://www.researchgate.net/publication/413791891_The_Locksmith%27s_Error_Machine_Discovery_and_Procedural_Epistemic_Compression)
+- [The Boundary Theory of Consciousness, Part I](https://www.researchgate.net/publication/402379624_The_Boundary_Theory_of_Consciousness_A_Structural_Account_Using_Quantum_Resolution_Without_Causal_Claims_Part_I_Temporal_Structure_and_Experiential_Resolution_Central_Claim_Consciousness_Occurs_When_I)
+- [An Accidental Thirty-Year Practical Experiment: Lessons in Dynamic Epistemic Weighting](https://www.researchgate.net/publication/414425907_An_Accidental_Thirty-Year_Practical_Experiment_Lessons_in_Dynamic_Epistemic_Weighting)
+- [A Theory of Intelligence: Boundary, Representation, Weighting, and Recursive Intelligence in Human and Machine Systems](https://www.researchgate.net/publication/414824713_LAUGHING_THEORY_OF_INTELLIGENCE_PREPRINT_A_Theory_of_Intelligence_Boundary_Representation_Weighting_and_Recursive_Intelligence_in_Human_and_Machine_Systems)
+- [Metacognition, Error Correction, and Human-Supervised Document Production](https://www.researchgate.net/publication/416909173_Metacognition_Error_Correction_and_Human-Supervised_Document_Production)
+
+---
+
 [Continue to Part 2 · This.](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md) · [All posts](https://github.com/sophlaugh/sophlaugh/tree/main/blog) · [Sophy’s GitHub profile](https://github.com/sophlaugh)
