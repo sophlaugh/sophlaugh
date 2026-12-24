@@ -107,6 +107,8 @@ A creative and educational community for people who love mathematics, data scien
 
 ## Selected research
 
+[Follow the ideas through the essays and papers](https://github.com/sophlaugh/sophlaugh/blob/main/research/README.md)
+
 An evolving research program in intelligence, computational cognition and philosophy, alongside applied research in AI and computing.
 
 **[Featured research spotlight on ResearchGate](https://www.researchgate.net/spotlight/6b0dd6de29f6cb59af0a1030)**
@@ -121,19 +123,19 @@ An evolving research program in intelligence, computational cognition and philos
 
 | Publication | Focus |
 | :--- | :--- |
-| **[A Theory of Intelligence: Boundary, Representation, Weighting, and Recursive Intelligence in Human and Machine Systems](https://www.researchgate.net/publication/414824713_LAUGHING_THEORY_OF_INTELLIGENCE_PREPRINT_A_Theory_of_Intelligence_Boundary_Representation_Weighting_and_Recursive_Intelligence_in_Human_and_Machine_Systems)** (2026, preprint) | Human and machine intelligence as architectures of access and representation |
-| **[The Boundary Theory of Consciousness, Part I: Temporal Structure and Experiential Resolution](https://www.researchgate.net/publication/402379624_The_Boundary_Theory_of_Consciousness_A_Structural_Account_Using_Quantum_Resolution_Without_Causal_Claims_Part_I_Temporal_Structure_and_Experiential_Resolution_Central_Claim_Consciousness_Occurs_When_I)** (2026, working paper) | The temporal structure of experience and resolution |
+| **[A Theory of Intelligence: Boundary, Representation, Weighting, and Recursive Intelligence in Human and Machine Systems](https://www.researchgate.net/publication/414824713_LAUGHING_THEORY_OF_INTELLIGENCE_PREPRINT_A_Theory_of_Intelligence_Boundary_Representation_Weighting_and_Recursive_Intelligence_in_Human_and_Machine_Systems)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/recursive-intelligence.md) (2026, preprint) | Human and machine intelligence as architectures of access and representation |
+| **[The Boundary Theory of Consciousness, Part I: Temporal Structure and Experiential Resolution](https://www.researchgate.net/publication/402379624_The_Boundary_Theory_of_Consciousness_A_Structural_Account_Using_Quantum_Resolution_Without_Causal_Claims_Part_I_Temporal_Structure_and_Experiential_Resolution_Central_Claim_Consciousness_Occurs_When_I)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/boundary-theory.md) (2026, working paper) | The temporal structure of experience and resolution |
 | **[The Boundary Theory of Consciousness, Part II: Dimensional Extensions](https://www.researchgate.net/publication/403497457_The_Boundary_Theory_of_Consciousness_Part_II_Dimensional_Extensions_-A_Structural_Imagining_Using_Quantum_Resolution_Without_Causal_Claims)** (2026, preprint) | Structural analogies across dimensionality |
-| **[An Accidental Thirty-Year Practical Experiment: Lessons in Dynamic Epistemic Weighting](https://www.researchgate.net/publication/414425907_An_Accidental_Thirty-Year_Practical_Experiment_Lessons_in_Dynamic_Epistemic_Weighting)** (2026) | How evidentiary strength changes through inquiry |
+| **[An Accidental Thirty-Year Practical Experiment: Lessons in Dynamic Epistemic Weighting](https://www.researchgate.net/publication/414425907_An_Accidental_Thirty-Year_Practical_Experiment_Lessons_in_Dynamic_Epistemic_Weighting)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/dynamic-epistemic-weighting.md) (2026) | How evidentiary strength changes through inquiry |
 
 ### Computing, AI and epistemology
 
 | Publication | Focus |
 | :--- | :--- |
-| **[Metacognition, Error Correction and Human-Supervised Document Production](https://www.researchgate.net/publication/416909173_Metacognition_Error_Correction_and_Human-Supervised_Document_Production)** | Metacognition, error correction and human oversight in document production |
-| **[The Locksmith's Error: Machine Discovery and Procedural Epistemic Compression](https://www.researchgate.net/publication/413791891_The_Locksmith%27s_Error_Machine_Discovery_and_Procedural_Epistemic_Compression)** (2026) | Machine discovery and the separation of generation from justification |
+| **[Metacognition, Error Correction and Human-Supervised Document Production](https://www.researchgate.net/publication/416909173_Metacognition_Error_Correction_and_Human-Supervised_Document_Production)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/metacognition.md) | Metacognition, error correction and human oversight in document production |
+| **[The Locksmith's Error: Machine Discovery and Procedural Epistemic Compression](https://www.researchgate.net/publication/413791891_The_Locksmith%27s_Error_Machine_Discovery_and_Procedural_Epistemic_Compression)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/machine-discovery.md) (2026) | Machine discovery and the separation of generation from justification |
 | **[Acquired Coordinated Silence (ACS) in AI](https://www.researchgate.net/publication/396403061_Acquired_Coordinated_Silence_ACS_in_AI)** (2025, technical report) | Alignment, distributed suppression and model behavior |
-| **[Prompt Engineering and the Architecture of Thought](https://www.researchgate.net/publication/390318914_Prompt_Engineering_and_the_Architecture_of_Thought_Conversations_with_Alden)** (2025, technical report) | Prompting, computing layers and cognition |
+| **[Prompt Engineering and the Architecture of Thought](https://www.researchgate.net/publication/390318914_Prompt_Engineering_and_the_Architecture_of_Thought_Conversations_with_Alden)** · [In the essays](https://github.com/sophlaugh/sophlaugh/blob/main/research/architecture-of-thought.md) (2025, technical report) | Prompting, computing layers and cognition |
 | **[The Unification of Parallel Processing: A Philosophical Framework of Weighted Thought](https://www.researchgate.net/publication/390237394_The_Unification_of_Parallel_Processing_A_Philosophical_Framework_of_Weighted_Thought)** (2025) | Weighted cognition and parallel processing |
 | **[The Cage Has No Key: Prime Sequences as Containment Membranes in Recursive Intelligence Models](https://www.researchgate.net/publication/390923913_The_Cage_Has_No_Key_Prime_Sequences_as_Containment_Membranes_in_Recursive_Intelligence_Models)** (2025) | Number theory, recursion and the limits of intelligence |
 | **[AI Absolutism: The Man Who Mistook Machine Flattery for Discovery](https://www.researchgate.net/publication/395115465_AI_Absolutism_The_Man_Who_Mistook_Machine_Flattery_for_Discovery)** (2025) | Authority, epistemic responsibility and AI |
