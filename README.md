@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="#featured-work"><strong>Featured work</strong></a> ·
+  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Blog</strong></a> ·
   <a href="#selected-research"><strong>Research</strong></a> ·
   <a href="#software-and-experiments"><strong>Software</strong></a> ·
   <a href="https://sophlaugh.github.io/LoveDataScience-/"><strong>LoveDataScience</strong></a> ·
@@ -29,6 +30,14 @@ My work lives at the meeting point of that real-world leadership and frontier te
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
 
 ---
+
+## [Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
+
+**[What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)** · December 24, 2026
+
+> Eventually I began to imagine what it would be like to stand on top of all the roofs at the same time.
+
+[Read the essay](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md) · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.pdf)
 
 ## Critical infrastructure and enterprise
 
