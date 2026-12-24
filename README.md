@@ -41,6 +41,8 @@ My work lives at the meeting point of that real-world leadership and frontier te
   <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Read my blog →</strong></a>
 </p>
 
+**[Read the entire essay · Parts 1 and 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-complete-essay.md)**
+
 **[What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)** · December 24, 2026
 
 > Eventually I began to imagine what it would be like to stand on top of all the roofs at the same time.

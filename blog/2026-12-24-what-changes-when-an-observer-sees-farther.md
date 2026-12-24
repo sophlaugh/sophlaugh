@@ -1,4 +1,4 @@
-[← Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
+[← Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog) · [Read the entire essay · Parts 1 and 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-complete-essay.md)
 
 # What Changes When an Observer Sees Farther?
 
@@ -112,6 +112,10 @@ I explored them by myself for decades, and today I can explore them alongside co
 <p align="center">
   <img src="./images/observer/sunset.webp" width="460" alt="A woman seated on the grass at sunset, her hair blowing across her face.">
 </p>
+
+**[Continue to Part 2 · This. →](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md)**
+
+[Read the entire essay · Parts 1 and 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-complete-essay.md)
 
 ---
 
