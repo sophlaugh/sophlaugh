@@ -17,3 +17,9 @@ December 24, 2026 · 18 min read
 > I have decided to dispense with the word *it*, at least temporarily, because I have been using it rather liberally in my investigations into the nature of existence, and it occurred to me that I haven’t the slightest idea what *it* is.
 
 [Read Part 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md) · [Download the PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-this-part-2.pdf)
+
+*In case you’re wondering what This sounds like…* 🎤
+
+[![Soph Laugh at the microphone — Sweet With a Little Heat](images/sweet-with-a-little-heat.png)](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT)
+
+[🎧 **Sweet With a Little Heat** on Spotify](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT) · [Apple Music](https://music.apple.com/us/album/sweet-with-a-little-heat-single/6842938414)
