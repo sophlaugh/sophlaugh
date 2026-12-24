@@ -31,6 +31,12 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 ---
 
+## Critical infrastructure and enterprise
+
+I plan and lead programs where the stakes are physical and public: international infrastructure, circular economy facilities, state finance in Mexico, and cultural heritage work with museums and archives in France. That experience shapes everything on this page. I approach artificial intelligence, cybersecurity and data science as infrastructure: systems that must be dependable, secure, accountable and built to last.
+
+[Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [Cobeal Group technical report on artificial intelligence infrastructure](https://www.researchgate.net/publication/392129990_No_AI_Doesn%27t_Drink_a_Bottle_of_Water_per_prompt_The_Engineering_Reality_of_AI_Infrastructure_Closed-Loop_AI_Cooling_and_Power_Technical_Report_Cobeal_Group_Cobealcom)
+
 ## [Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
 
 <p align="center">
@@ -56,12 +62,6 @@ My work lives at the meeting point of that real-world leadership and frontier te
 [![Soph Laugh at the microphone — Sweet With a Little Heat](blog/images/sweet-with-a-little-heat.png)](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT)
 
 [🎧 **Sweet With a Little Heat** on Spotify](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT) · [Apple Music](https://music.apple.com/us/album/sweet-with-a-little-heat-single/6842938414)
-
-## Critical infrastructure and enterprise
-
-I plan and lead programs where the stakes are physical and public: international infrastructure, circular economy facilities, state finance in Mexico, and cultural heritage work with museums and archives in France. That experience shapes everything on this page. I approach artificial intelligence, cybersecurity and data science as infrastructure: systems that must be dependable, secure, accountable and built to last.
-
-[Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [Cobeal Group technical report on artificial intelligence infrastructure](https://www.researchgate.net/publication/392129990_No_AI_Doesn%27t_Drink_a_Bottle_of_Water_per_prompt_The_Engineering_Reality_of_AI_Infrastructure_Closed-Loop_AI_Cooling_and_Power_Technical_Report_Cobeal_Group_Cobealcom)
 
 ---
 
