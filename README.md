@@ -33,6 +33,14 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 ## [Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
 
+<p align="center">
+  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><img src="assets/field-office-campeche.jpg" alt="Read my blog — Sophy Laughing writing at her desk in her first field office in Campeche, Mexico" width="100%"></a>
+</p>
+<p align="center">
+  <em>My first field office in the jungle of Campeche, Mexico.</em><br>
+  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Read my blog →</strong></a>
+</p>
+
 **[What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)** · December 24, 2026
 
 > Eventually I began to imagine what it would be like to stand on top of all the roofs at the same time.
