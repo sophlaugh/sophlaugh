@@ -2,6 +2,8 @@
 
 **Sophy M. Laughing, Ph.D., MBA** · [GitHub profile](https://github.com/sophlaugh)
 
+[Follow the ideas through the essays and papers](https://github.com/sophlaugh/sophlaugh/blob/main/research/README.md)
+
 ## Part 1 · [What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)
 
 December 24, 2026 · 18 min read
