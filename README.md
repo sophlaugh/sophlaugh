@@ -10,6 +10,7 @@
 <p align="center"><em>Where critical infrastructure meets frontier technology.</em></p>
 
 <p align="center">
+  <a href="https://github.com/COBEAL"><strong>Cobeal</strong></a> ·
   <a href="#featured-work"><strong>Featured work</strong></a> ·
   <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Blog</strong></a> ·
   <a href="#selected-research"><strong>Research</strong></a> ·
@@ -18,13 +19,17 @@
   <a href="#connect-and-collaborate"><strong>Connect</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/COBEAL"><img src="assets/cobeal-banner.png" alt="Cobeal: trusted EPCIC partner for critical infrastructure. Visit Cobeal on GitHub." width="100%"></a>
+</p>
+
 I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Cobeal Systems, Inc., Cobeal's proprietary critical artificial intelligence platform, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
 
 My work lives at the meeting point of that real-world leadership and frontier technology. I hold a Master of Business Administration and a doctorate in applied and professional ethics, and I study how intelligence works in human and machine systems: representation, epistemic weighting, recursion and boundaries. I build to understand. I design, test and iterate across many levels at once, and I publish the mathematics and the code so others can see the mechanisms and reproduce the results themselves.
 
 | If you are… | Start here |
 | :--- | :--- |
-| **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A defense, government or infrastructure partner** | [Cobeal](https://github.com/COBEAL) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
 | **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
@@ -40,6 +45,14 @@ I plan and lead programs where the stakes are physical and public: international
 ---
 
 ## Featured work
+
+### Cobeal
+
+<a href="https://github.com/COBEAL"><img src="assets/cobeal-banner.png" width="100%" alt="Cobeal: trusted EPCIC partner for critical infrastructure"></a>
+
+**[Visit Cobeal on GitHub](https://github.com/COBEAL)** · **[Explore our capabilities](https://cobeal.github.io)** · [cobeal.com](https://cobeal.com)
+
+I lead The Cobeal Group and Cobeal Systems, Inc. Founded in 1963, Cobeal engineers, procures, constructs, installs, commissions and maintains the controlled environments that critical work depends on: vaults and preservation, cleanrooms and biosafety, defense infrastructure and circular economy facilities that turn waste into local value. Cobeal Systems builds Cobeal's proprietary critical artificial intelligence platform. The work that follows on this page supports Cobeal and the programs I lead.
 
 ### Post-Quantum Security Transition
 
