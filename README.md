@@ -37,32 +37,6 @@ I plan and lead programs where the stakes are physical and public: international
 
 [Website](https://sophylaughing.com/) · [ResearchGate](https://www.researchgate.net/profile/Sophy-Laughing) · [Cobeal Group technical report on artificial intelligence infrastructure](https://www.researchgate.net/publication/392129990_No_AI_Doesn%27t_Drink_a_Bottle_of_Water_per_prompt_The_Engineering_Reality_of_AI_Infrastructure_Closed-Loop_AI_Cooling_and_Power_Technical_Report_Cobeal_Group_Cobealcom)
 
-## [Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
-
-<p align="center">
-  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><img src="assets/field-office-campeche.jpg" alt="Read my blog — Sophy Laughing writing at her desk in her first field office in Campeche, Mexico" width="100%"></a>
-</p>
-<p align="center">
-  <em>My first field office in the jungle of Campeche, Mexico.</em><br>
-  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Read my blog →</strong></a>
-</p>
-
-**[Read the entire essay · Parts 1 and 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-complete-essay.md)**
-
-**[What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)** · December 24, 2026
-
-> Eventually I began to imagine what it would be like to stand on top of all the roofs at the same time.
-
-[Read the essay](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md) · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.pdf)
-
-**[Part 2 · This.](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md)** · December 24, 2026 · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-this-part-2.pdf)
-
-*In case you’re wondering what This sounds like…* 🎤
-
-[![Soph Laugh at the microphone — Sweet With a Little Heat](blog/images/sweet-with-a-little-heat.png)](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT)
-
-[🎧 **Sweet With a Little Heat** on Spotify](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT) · [Apple Music](https://music.apple.com/us/album/sweet-with-a-little-heat-single/6842938414)
-
 ---
 
 ## Featured work
@@ -153,6 +127,32 @@ An evolving research program in intelligence, computational cognition and philos
 | **[Why the Omniverse (AI Simulations) and the Cosmos (Physical World) Must Merge for AI to Be Truly Effective in Global Business](https://www.researchgate.net/publication/388928107_Why_the_Omniverse_AI_Simulations_and_the_Cosmos_Physical_World_Must_Merge_for_AI_to_Be_Truly_Effective_in_Global_Business)** | AI simulations and their relationship to physical systems |
 
 [**ResearchGate publication archive**](https://www.researchgate.net/profile/Sophy-Laughing) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) · [Theory of Intelligence on YouTube](https://www.youtube.com/@ThetheoryofIntelligence)
+
+## [Blog](https://github.com/sophlaugh/sophlaugh/tree/main/blog)
+
+<p align="center">
+  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><img src="assets/field-office-campeche.jpg" alt="Read my blog — Sophy Laughing writing at her desk in her first field office in Campeche, Mexico" width="100%"></a>
+</p>
+<p align="center">
+  <em>My first field office in the jungle of Campeche, Mexico.</em><br>
+  <a href="https://github.com/sophlaugh/sophlaugh/tree/main/blog"><strong>Read my blog →</strong></a>
+</p>
+
+**[Read the entire essay · Parts 1 and 2](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-complete-essay.md)**
+
+**[What Changes When an Observer Sees Farther?](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md)** · December 24, 2026
+
+> Eventually I began to imagine what it would be like to stand on top of all the roofs at the same time.
+
+[Read the essay](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.md) · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-what-changes-when-an-observer-sees-farther.pdf)
+
+**[Part 2 · This.](https://github.com/sophlaugh/sophlaugh/blob/main/blog/2026-12-24-this-part-2.md)** · December 24, 2026 · [PDF](https://github.com/sophlaugh/sophlaugh/raw/refs/heads/main/blog/2026-12-24-this-part-2.pdf)
+
+*In case you’re wondering what This sounds like…* 🎤
+
+[![Soph Laugh at the microphone — Sweet With a Little Heat](blog/images/sweet-with-a-little-heat.png)](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT)
+
+[🎧 **Sweet With a Little Heat** on Spotify](https://open.spotify.com/album/5UsUzrbB77TqDnzHPskwnT) · [Apple Music](https://music.apple.com/us/album/sweet-with-a-little-heat-single/6842938414)
 
 ## Software and experiments
 
