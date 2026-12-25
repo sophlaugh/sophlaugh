@@ -5,7 +5,7 @@
 
 <h1 align="center">Dr. Sophy M. Laughing</h1>
 
-<p align="center"><strong>Chief Executive Officer · Critical Infrastructure Master Planner · Philosopher · Researcher · Data Scientist</strong></p>
+<p align="center"><strong>Chief Executive Officer · Critical Infrastructure Master Planner · Philosopher · Researcher · Data Scientist · Content Creator</strong></p>
 
 <p align="center"><em>Where critical infrastructure meets frontier technology.</em></p>
 
