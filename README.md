@@ -24,7 +24,7 @@ My work lives at the meeting point of that real-world leadership and frontier te
 
 | If you are… | Start here |
 | :--- | :--- |
-| **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A defense, government or infrastructure partner** | [Cobeal](#cobeal) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
 | **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
 | **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
@@ -40,6 +40,14 @@ I plan and lead programs where the stakes are physical and public: international
 ---
 
 ## Featured work
+
+### Cobeal
+
+<a href="https://github.com/COBEAL"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/cobeal-banner.png" width="100%" alt="Cobeal"></a>
+
+**[Visit Cobeal on GitHub](https://github.com/COBEAL)** · [What Cobeal builds](https://cobeal.github.io/) · [Cobeal blog](https://cobeal.github.io/blog/) · [cobeal.com](https://cobeal.com)
+
+Founded in 1963, Cobeal engineers, builds, commissions and maintains the controlled environments that critical work depends on, from cleanrooms and preservation vaults to defense infrastructure and circular economy facilities. Cobeal Systems, Inc. adds a proprietary critical artificial intelligence platform for the operators of essential infrastructure. The projects below support this and my other work.
 
 ### Post-Quantum Security Transition
 
