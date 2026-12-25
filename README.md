@@ -27,7 +27,7 @@ My work lives at the meeting point of that real-world leadership and frontier te
 | **A defense, government or infrastructure partner** | [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
 | **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
-| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/) |
+| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
 
 ---
 
@@ -95,15 +95,17 @@ The Human–AI Operator Taxonomy asks how we operate alongside language models: 
 
 <p align="center"><em>A private research program in machine intelligence. In development.</em></p>
 
-### LoveDataScience and AI for Seniors
+### LoveDataScience
 
 <a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
 
-**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/) · **[Read AI for Seniors](https://sophlaugh.github.io/LoveDataScience-/AI-for-Seniors/)**
+**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/) · **[Read Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)**
 
 A creative and educational community for people who love mathematics, data science, artificial intelligence, code, art, music and cinema. Every published project invites you to investigate, reproduce and extend the underlying mathematics. Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
 
-*AI for Seniors is a free illustrated textbook, dedicated to my mom and her generation, who paved the way for all of us.*
+*Computing and Artificial Intelligence* traces the history of computing from early computers to modern large language models. Its 25 illustrated chapters include hands-on exercises in Python, mathematics and machine learning.
+
+*Dedicated to my mom, Mary.*
 
 ---
 
