@@ -27,7 +27,7 @@ My work lives at the meeting point of that real-world leadership and frontier te
 | **A defense, government or infrastructure partner** | [Cobeal](#cobeal) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
 | **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
-| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Book · Computation to Intelligence?](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
+| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Book · Computation to Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
 
 ---
 
@@ -85,7 +85,9 @@ The Human–AI Operator Taxonomy asks how we operate alongside language models: 
 
 A creative and educational community for people who love mathematics, data science, artificial intelligence, code, art, music and cinema. Every published project invites you to investigate, reproduce and extend the underlying mathematics. Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
 
-### Book · [Computation to Intelligence?](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)
+### Book · [Computation to Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)
+
+<a href="https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/"><img src="assets/computation-to-intelligence.png" width="100%" alt="Read Computation to Intelligence by Sophy M. Laughing, Ph.D., MBA"></a>
 
 *An Illustrated History of Computing, from Early Machines to Modern AI*
 
