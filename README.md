@@ -81,9 +81,13 @@ The Human–AI Operator Taxonomy asks how we operate alongside language models: 
 
 <a href="https://sophlaugh.github.io/LoveDataScience-/"><img src="assets/feature-love-data-science-studio.jpg" width="100%" alt="LoveDataScience: mathematics, code, art, music and cinema."></a>
 
-**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/) · **[Read Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)**
+**[Explore the free learning library](https://sophlaugh.github.io/LoveDataScience-/)** · [Source code](https://github.com/sophlaugh/LoveDataScience-) · [Instagram @LoveDataScience](https://www.instagram.com/lovedatascience/)
 
 A creative and educational community for people who love mathematics, data science, artificial intelligence, code, art, music and cinema. Every published project invites you to investigate, reproduce and extend the underlying mathematics. Start with [The Math Behind AI](https://sophlaugh.github.io/LoveDataScience-/AI/Math-Behind-AI/), [A Curve Without an End](https://sophlaugh.github.io/LoveDataScience-/Mathematics/Torus-Knot/) or [The Algorithm of a Dance](https://sophlaugh.github.io/LoveDataScience-/Creative-Computing/Chaplin-Dance/).
+
+### [Computing and Artificial Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)
+
+**[Read the book](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/)** · [Start with Chapter 1](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/Chapters/01-The-Computer-and-Its-Physical-Components/)
 
 *Computing and Artificial Intelligence* traces the history of computing from early computers to modern large language models. Its 25 illustrated chapters include hands-on exercises in Python, mathematics and machine learning.
 
