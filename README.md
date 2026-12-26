@@ -87,8 +87,6 @@ A creative and educational community for people who love mathematics, data scien
 
 *Computing and Artificial Intelligence* traces the history of computing from early computers to modern large language models. Its 25 illustrated chapters include hands-on exercises in Python, mathematics and machine learning.
 
-*Dedicated to my mom, Mary.*
-
 ---
 
 ## Selected research
