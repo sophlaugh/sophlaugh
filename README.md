@@ -5,7 +5,7 @@
 
 <h1 align="center">Dr. Sophy M. Laughing</h1>
 
-<p align="center"><strong>Chief Executive Officer · Critical Infrastructure Master Planner · Philosopher · Researcher · Data Scientist · Content Creator</strong></p>
+<p align="center"><strong>Chief Executive Officer · Critical Infrastructure Master Planner · Philosopher · Researcher · Data Scientist · Author</strong></p>
 
 <p align="center"><em>Where critical infrastructure meets frontier technology.</em></p>
 
@@ -18,16 +18,16 @@
   <a href="#connect-and-collaborate"><strong>Connect</strong></a>
 </p>
 
-I lead the planning and delivery of critical infrastructure. As Chief Executive Officer of The Cobeal Group and Cobeal Systems, Inc., Cobeal's proprietary critical artificial intelligence platform, I serve as master planner for international infrastructure, circular economy and cultural heritage preservation programs, working alongside government partners.
+I am Chief Executive Officer of The Cobeal Group and Cobeal Systems, Inc., where I lead planning and delivery for critical infrastructure, circular-economy, and cultural-heritage programs with government partners. My work connects infrastructure strategy with frontier technology, with a focus on systems that must be dependable, secure, and accountable.
 
-My work lives at the meeting point of that real-world leadership and frontier technology. I hold a Master of Business Administration and a doctorate in applied and professional ethics, and I study how intelligence works in human and machine systems: representation, epistemic weighting, recursion and boundaries. I build to understand. I design, test and iterate across many levels at once, and I publish the mathematics and the code so others can see the mechanisms and reproduce the results themselves.
+I hold a Master of Business Administration and a doctorate in applied and professional ethics. My research explores intelligence in human and machine systems—representation, epistemic weighting, recursion, and boundaries. I build and publish software and reproducible work so others can inspect the methods and extend the results.
 
 | If you are… | Start here |
 | :--- | :--- |
-| **A defense, government or infrastructure partner** | [Cobeal](#cobeal) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Critical infrastructure and enterprise](#critical-infrastructure-and-enterprise) |
+| **A defense, government or infrastructure partner** | [Cobeal](#cobeal) · [Post-Quantum Security Transition](#post-quantum-security-transition) · [Infrastructure work](#critical-infrastructure-and-enterprise) |
 | **A researcher** | [Selected research](#selected-research) · [HAOT Explorer](#haot-explorer) · [ORCID 0000-0002-9068-0497](https://orcid.org/0000-0002-9068-0497) |
-| **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [Software and experiments](#software-and-experiments) |
-| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Book · Computation to Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
+| **A developer** | [Post-quantum readiness toolkit](https://github.com/sophlaugh/immediate-strategic-security-update) · [HAOT Explorer](https://github.com/sophlaugh/HAOT-explorer) · [More software](#software-and-experiments) |
+| **A learner or creator** | [LoveDataScience](https://sophlaugh.github.io/LoveDataScience-/) · [Computation to Intelligence](https://sophlaugh.github.io/LoveDataScience-/Computing-and-AI/) |
 
 ---
 
